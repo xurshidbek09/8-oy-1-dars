@@ -1,0 +1,24 @@
+{
+    "header-data":[
+        {"id":"1", "path":"/", "content":"Home"},
+        {"id":"2", "path":"/features", "content":"Features"},
+        {"id":"3", "path":"/pricing", "content":"Pricing"},
+        {"id":"4", "path":"/about-us", "content":"About Us"},
+        {"id":"5", "path":"/help", "content":"Help"}
+    ],
+    "hero-data":{
+        "title":"This headline Is The Gist Of The Your Whole Website",
+        "description":"And the description of hero section is follow up message after the punch of a great headline. So, make it short, simple, descriptive and to the point.",
+        "images":[
+            "https://upload.wikimedia.org/wikipedia/commons/1/17/Logitech_logo.svg",
+            "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/3840px-Google_2015_logo.svg.png",
+            "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/3840px-Amazon_logo.svg.png"
+        ]
+    
+    },
+    "headline-data":[
+        {"id":"1", "title":"First Benefit", "desc":"Gorgeous, high-quality design system for mobile, tablet & desktop devices a few "},
+        {"id":"2", "title":"Second Benefit", "desc":"Gorgeous, high-quality design system for mobile, tablet & desktop devices a few "},
+        {"id":"3", "title":"Third Benefit", "desc":"Gorgeous, high-quality design system for mobile, tablet & desktop devices a few "}
+    ]
+}
